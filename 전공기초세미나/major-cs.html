@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html class="light" lang="ko">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Computer & Software Engineering | WKU Portal</title>
+    <meta name="description" content="원광대학교 컴퓨터·소프트웨어공학 전공의 8학기 커리큘럼, 연구실 정보 및 졸업 후 진로 로드맵을 상세히 안내합니다."/>
+    
+    <!-- OG Tags -->
+    <meta property="og:title" content="Computer & Software Engineering | WKU Portal"/>
+    <meta property="og:description" content="알고리즘부터 AI까지, 미래 SW 전문가를 위한 심화 가이드."/>
+    <meta property="og:image" content="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=1000"/>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#005da7",
+                        "on-surface": "#191c1d",
+                        "surface": "#f8f9fa"
+                    },
+                    fontFamily: {
+                        "orbitron": ["Orbitron"],
+                        "mono": ["JetBrains Mono"]
+                    }
+                },
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-blue-200 transition-colors duration-300">
+
+<header class="fixed top-0 w-full z-50 glass-nav shadow-sm">
+    <div class="flex justify-between items-center px-8 h-20 max-w-full">
+        <div class="flex items-center gap-4">
+            <a href="index.html" class="flex items-center gap-2 text-primary">
+                <span class="material-symbols-outlined">arrow_back</span>
+                <span class="text-2xl font-bold orbitron tracking-tighter">WKU_ENG3</span>
+            </a>
+        </div>
+        <nav class="hidden md:flex items-center gap-8 font-medium">
+            <a class="nav-link text-slate-600" href="index.html">Home</a>
+            <a class="nav-link text-primary font-bold border-b-2 border-primary" href="major-cs.html">Computer / SW</a>
+            <a class="nav-link text-slate-600 hover:text-primary" href="major-game.html">Game Contents</a>
+            <a class="nav-link text-slate-600 hover:text-primary" href="survival-guide.html">Survival Guide</a>
+            <a class="nav-link text-slate-600 hover:text-primary" href="academic.html">Academic</a>
+        </nav>
+        <div class="flex items-center gap-4">
+            <button id="dark-mode-toggle" class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+                <span class="material-symbols-outlined" id="dark-mode-icon">dark_mode</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main class="pt-20">
+    <!-- Major Hero -->
+    <section class="py-24 bg-gradient-to-b from-blue-50 to-white dark:from-slate-900 dark:to-slate-950">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl">
+                <span class="mono text-primary font-bold uppercase tracking-widest text-sm mb-4 block">Major_01</span>
+                <h1 class="orbitron text-4xl md:text-6xl font-bold mb-8">Computer &<br/>Software Engineering</h1>
+                <p class="text-xl text-slate-600 dark:text-slate-400 leading-relaxed mb-12">
+                    논리적인 사고로 복잡한 문제를 해결하고, 디지털 세상을 움직이는 핵심 소프트웨어를 설계합니다. 인공지능부터 클라우드 인프라까지, 전 산업의 디지털 전환을 이끄는 주역이 됩니다.
+                </p>
+                <div class="flex gap-4">
+                    <span class="px-6 py-2 bg-white dark:bg-slate-800 rounded-full border border-slate-200 dark:border-slate-700 text-sm font-bold shadow-sm">#AI_Expert</span>
+                    <span class="px-6 py-2 bg-white dark:bg-slate-800 rounded-full border border-slate-200 dark:border-slate-700 text-sm font-bold shadow-sm">#System_Architect</span>
+                    <span class="px-6 py-2 bg-white dark:bg-slate-800 rounded-full border border-slate-200 dark:border-slate-700 text-sm font-bold shadow-sm">#Cyber_Security</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Roadmap -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="orbitron text-3xl font-bold mb-4">4-Year Curriculum Roadmap</h2>
+                <p class="text-slate-500">기초부터 실전 프로젝트까지 체계적인 학습 경로</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Year 1 -->
+                <div class="p-8 bg-white dark:bg-slate-800 rounded-[2rem] border border-slate-100 dark:border-slate-800 relative group hover:border-primary transition-all scroll-reveal">
+                    <div class="absolute -top-4 left-8 px-4 py-1 bg-primary text-white text-xs orbitron font-bold rounded-full">Year 01</div>
+                    <h3 class="text-xl font-bold mb-6 mt-4">Fundamental</h3>
+                    <ul class="space-y-4 text-sm text-slate-600 dark:text-slate-400">
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 파이썬 프로그래밍 원리</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 창의공학설계</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 확률 및 통계</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> C언어 기초</li>
+                    </ul>
+                </div>
+                <!-- Year 2 -->
+                <div class="p-8 bg-white dark:bg-slate-800 rounded-[2rem] border border-slate-100 dark:border-slate-800 relative group hover:border-primary transition-all scroll-reveal">
+                    <div class="absolute -top-4 left-8 px-4 py-1 bg-primary text-white text-xs orbitron font-bold rounded-full">Year 02</div>
+                    <h3 class="text-xl font-bold mb-6 mt-4">Core Structure</h3>
+                    <ul class="space-y-4 text-sm text-slate-600 dark:text-slate-400">
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 자료구조 및 알고리즘</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 객체지향프로그래밍(Java)</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 운영체제 (OS)</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 컴퓨터 구조</li>
+                    </ul>
+                </div>
+                <!-- Year 3 -->
+                <div class="p-8 bg-white dark:bg-slate-800 rounded-[2rem] border border-slate-100 dark:border-slate-800 relative group hover:border-primary transition-all scroll-reveal">
+                    <div class="absolute -top-4 left-8 px-4 py-1 bg-primary text-white text-xs orbitron font-bold rounded-full">Year 03</div>
+                    <h3 class="text-xl font-bold mb-6 mt-4">Advanced Tech</h3>
+                    <ul class="space-y-4 text-sm text-slate-600 dark:text-slate-400">
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 인공지능 및 머신러닝</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 데이터베이스 설계</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 소프트웨어공학론</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 네트워크 프로그래밍</li>
+                    </ul>
+                </div>
+                <!-- Year 4 -->
+                <div class="p-8 bg-white dark:bg-slate-800 rounded-[2rem] border border-slate-100 dark:border-slate-800 relative group hover:border-primary transition-all scroll-reveal">
+                    <div class="absolute -top-4 left-8 px-4 py-1 bg-primary text-white text-xs orbitron font-bold rounded-full">Year 04</div>
+                    <h3 class="text-xl font-bold mb-6 mt-4">Project & Career</h3>
+                    <ul class="space-y-4 text-sm text-slate-600 dark:text-slate-400">
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 캡스톤 디자인 (1, 2)</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 클라우드 시스템 보안</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 전공 현장 실습</li>
+                        <li class="flex items-start gap-2"><span class="text-primary">•</span> 리더십 졸업 연구</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lab & Specialty -->
+    <section class="py-24 bg-slate-950 text-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="orbitron text-3xl md:text-5xl font-bold mb-8 leading-tight">Innovation Centers.<br/>Research Beyond.</h2>
+                    <p class="text-slate-400 mb-12 leading-relaxed">학과 내 다양한 연구실(Lab) 활동을 통해 실제 산업 현장의 기술을 연구합니다. 방학 기간 실무 프로젝트 참가 및 논문 작성을 통해 경쟁력을 강화합니다.</p>
+                    <div class="space-y-6">
+                        <div class="flex gap-4 p-6 bg-slate-900 rounded-3xl border border-slate-800">
+                            <span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+                            <div>
+                                <h4 class="font-bold mb-1">AI & Intelligent Systems Lab</h4>
+                                <p class="text-xs text-slate-500">딥러닝 기반 이미지 분석, 자연어 처리(NLP) 엔진 개발</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 p-6 bg-slate-900 rounded-3xl border border-slate-800">
+                            <span class="material-symbols-outlined text-purple-500 text-3xl">cloud</span>
+                            <div>
+                                <h4 class="font-bold mb-1">Cloud & Distributed Computing Lab</h4>
+                                <p class="text-xs text-slate-500">대규모 데이터 처리를 위한 분산 시스템 및 서버 보안 연구</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="aspect-square bg-gradient-to-tr from-primary to-purple-600 rounded-[3rem] p-12 relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-20" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=1000'); background-size: cover;"></div>
+                        <div class="relative z-10 h-full flex flex-col justify-end">
+                            <div class="text-5xl font-bold orbitron mb-4">CS Lab 24/7</div>
+                            <p class="text-sm font-medium">당신의 아이디어를 현실로 만드는 무한한 개발 공간.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Path -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="orbitron text-3xl font-bold mb-4">Your Career Infinity</h2>
+                <p class="text-slate-500">컴퓨터·소프트웨어 전공자가 진출하는 다양한 분야</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-12">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-50 dark:bg-blue-900/30 rounded-full flex items-center justify-center text-primary mx-auto mb-4">
+                        <span class="material-symbols-outlined text-3xl">code</span>
+                    </div>
+                    <span class="font-bold">Full-Stack Dev</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-50 dark:bg-blue-900/30 rounded-full flex items-center justify-center text-primary mx-auto mb-4">
+                        <span class="material-symbols-outlined text-3xl">smart_toy</span>
+                    </div>
+                    <span class="font-bold">AI Engineer</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-50 dark:bg-blue-900/30 rounded-full flex items-center justify-center text-primary mx-auto mb-4">
+                        <span class="material-symbols-outlined text-3xl">security</span>
+                    </div>
+                    <span class="font-bold">Security Expert</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-50 dark:bg-blue-900/30 rounded-full flex items-center justify-center text-primary mx-auto mb-4">
+                        <span class="material-symbols-outlined text-3xl">data_exploration</span>
+                    </div>
+                    <span class="font-bold">Data Scientist</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-slate-950 text-slate-400 py-12">
+    <div class="container mx-auto px-6 text-center text-xs">
+        © 2024 Wonkwang University | Dept. of Computer & Software Engineering
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

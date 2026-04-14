@@ -1,79 +1,253 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html class="light" lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>원광대학교 공학3계열 신입생 블로그</title>
-    <meta name="description" content="원광대학교 공학3계열(컴퓨터·소프트웨어공학, 게임콘텐츠학) 신입생들을 위한 정보 공유 및 소통 공간입니다.">
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>WKU Engineering Portal | Digital Curator</title>
+    <meta name="description" content="원광대학교 공학3계열(컴퓨터·소프트웨어공학, 게임콘텐츠학) 신입생을 위한 프리미엄 디지털 정보 포털. 전공 로드맵부터 생존 가이드까지 모든 정보를 제공합니다."/>
+    <meta name="keywords" content="원광대학교, 공학3계열, 컴퓨터공학, 소프트웨어공학, 게임콘텐츠, 대학생활 가이드"/>
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://kksso.github.io/전공기초세미나/"/>
+    <meta property="og:title" content="WKU Engineering Portal | Digital Curator"/>
+    <meta property="og:description" content="미래 엔지니어를 위한 종합 정보 허브. 원광대 공학3계열의 모든 것을 한눈에."/>
+    <meta property="og:image" content="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200"/>
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image"/>
+    <meta property="twitter:title" content="WKU Engineering Portal | Digital Curator"/>
+    <meta property="twitter:description" content="원광대 공학3계열 신입생을 위한 완벽한 생존 가이드 및 전공 로드맵."/>
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200"/>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=JetBrains+Mono&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#005da7",
+                        "secondary": "#4e6073",
+                        "surface": "#f8f9fa",
+                        "on-surface": "#191c1d",
+                        "primary-container": "#2976c7"
+                    },
+                    fontFamily: {
+                        "orbitron": ["Orbitron"],
+                        "mono": ["JetBrains Mono"],
+                        "headline": ["Space Grotesk"]
+                    }
+                },
+            }
+        }
+    </script>
 </head>
-<body>
-    <header>
-        <div class="logo">WKU_ENG3</div>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#departments">Major</a></li>
-                <li><a href="#guide">Guide</a></li>
-                <li><a href="#posts">Posts</a></li>
-            </ul>
+<body class="bg-surface text-on-surface selection:bg-blue-200 transition-colors duration-300">
+
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-nav shadow-sm">
+    <div class="flex justify-between items-center px-8 h-20 max-w-full">
+        <div class="flex items-center gap-4">
+            <button id="mobile-menu-toggle" class="md:hidden p-2 hover:bg-slate-100 rounded-full">
+                <span class="material-symbols-outlined text-primary">menu</span>
+            </button>
+            <a href="index.html" class="text-2xl font-bold text-primary orbitron tracking-tighter">WKU_ENG3</a>
+        </div>
+        <nav class="hidden md:flex items-center gap-8 font-medium">
+            <a class="nav-link text-primary font-bold" href="index.html">Home</a>
+            <div class="group relative">
+                <button class="nav-link flex items-center gap-1 text-slate-600 hover:text-primary transition-colors">
+                    Majors <span class="material-symbols-outlined text-sm">expand_more</span>
+                </button>
+                <div class="absolute top-full left-0 mt-2 w-48 bg-white dark:bg-slate-900 shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 dark:border-slate-800">
+                    <a href="major-cs.html" class="block px-4 py-3 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-t-xl transition-colors">Computer / SW</a>
+                    <a href="major-game.html" class="block px-4 py-3 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-b-xl transition-colors">Game Contents</a>
+                </div>
+            </div>
+            <a class="nav-link text-slate-600 hover:text-primary transition-colors" href="survival-guide.html">Survival Guide</a>
+            <a class="nav-link text-slate-600 hover:text-primary transition-colors" href="academic.html">Academic</a>
         </nav>
-    </header>
+        <div class="flex items-center gap-4">
+            <button id="dark-mode-toggle" class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+                <span class="material-symbols-outlined" id="dark-mode-icon">dark_mode</span>
+            </button>
+        </div>
+    </div>
+</header>
 
-    <main id="home">
-        <section class="hero">
-            <h1 style="font-family: 'Orbitron', sans-serif; letter-spacing: 2px;">Hello World,<br>Game Start.</h1>
-            <p>원광대학교 공학3계열 신입생 여러분을 환영합니다. <br>SW와 게임 콘텐츠의 융합, 무한한 가능성의 세계로.</p>
-            <a href="#guide" class="cta-btn">가이드 시작하기</a>
-        </section>
-
-        <section id="departments" style="padding-top: 100px;">
-            <div class="section-title">
-                <h2>공학3계열 전공 안내</h2>
-                <p>디지털 시대를 이끄는 핵심 인재</p>
+<main class="pt-20">
+    <!-- Hero Dashboard -->
+    <section class="relative min-h-[600px] flex items-center justify-center overflow-hidden bg-white dark:bg-slate-950">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(#005da7 1px, transparent 1px); background-size: 30px 30px;"></div>
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1 text-center md:text-left">
+                    <div class="mono text-primary text-sm font-bold tracking-widest uppercase mb-4">Engineering School 3 Portal</div>
+                    <h1 class="orbitron text-5xl md:text-7xl font-bold mb-6 leading-tight">Beyond Innovation,<br/>Into Reality.</h1>
+                    <p class="text-slate-600 dark:text-slate-400 text-lg mb-10 max-w-xl leading-relaxed">
+                        원광대학교 공학3계열의 모든 정보를 한곳에 모았습니다. 미래를 준비하는 엔지니어를 위한 종합 가이드와 심화 커리큘럼을 확인하세요.
+                    </p>
+                    <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                        <a href="major-cs.html" class="px-8 py-4 bg-primary text-white rounded-xl font-bold shadow-lg shadow-primary/30 hover:-translate-y-1 transition-all">전공 탐색하기</a>
+                        <a href="survival-guide.html" class="px-8 py-4 bg-slate-100 dark:bg-slate-800 text-on-surface rounded-xl font-bold hover:bg-slate-200 transition-all">생존 가이드</a>
+                    </div>
+                </div>
+                <div class="flex-1 grid grid-cols-2 gap-4 animate-fade-in">
+                    <div class="bg-blue-50 dark:bg-blue-900/20 p-6 rounded-3xl border border-blue-100 dark:border-blue-800">
+                        <div class="text-3xl font-bold text-primary orbitron mb-2">92%</div>
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-tighter">Employment Rate</div>
+                    </div>
+                    <div class="bg-purple-50 dark:bg-purple-900/20 p-6 rounded-3xl border border-purple-100 dark:border-purple-800">
+                        <div class="text-3xl font-bold text-purple-600 orbitron mb-2">15+</div>
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-tighter">Research Labs</div>
+                    </div>
+                    <div class="bg-emerald-50 dark:bg-emerald-900/20 p-6 rounded-3xl border border-emerald-100 dark:border-emerald-800">
+                        <div class="text-3xl font-bold text-emerald-600 orbitron mb-2">2500+</div>
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-tighter">Active Students</div>
+                    </div>
+                    <div class="bg-orange-50 dark:bg-orange-900/20 p-6 rounded-3xl border border-orange-100 dark:border-orange-800">
+                        <div class="text-3xl font-bold text-orange-600 orbitron mb-2">30+</div>
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-tighter">Global Partners</div>
+                    </div>
+                </div>
             </div>
-            <div class="grid-container">
-                <div class="card">
-                    <h3>컴퓨터·소프트웨어공학</h3>
-                    <p>논리적인 사고로 복잡한 문제를 해결하고, 세상을 변화시킬 혁신적인 소프트웨어를 개발합니다. AI, 클라우드, 보안 분야의 리더로 성장합니다.</p>
+        </div>
+    </section>
+
+    <!-- Content Roadmap Summary -->
+    <section class="py-24 bg-slate-50 dark:bg-slate-900/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="orbitron text-3xl font-bold mb-4">Portal Dashboard</h2>
+                <p class="text-slate-500">필요한 정보를 카테고리별로 빠르게 찾아보세요.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card: Majors -->
+                <div class="group bg-white dark:bg-slate-800 p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all scroll-reveal">
+                    <div class="w-14 h-14 bg-blue-100 dark:bg-blue-900/30 rounded-2xl flex items-center justify-center text-primary mb-6">
+                        <span class="material-symbols-outlined text-3xl">school</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">전공 심화 안내</h3>
+                    <p class="text-slate-500 mb-8 leading-relaxed">컴퓨터·소프트웨어공학 및 게임콘텐츠학의 상세 커리큘럼과 연구 분야를 확인하세요.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-2 text-sm font-medium"><span class="w-1 h-1 bg-primary rounded-full"></span> 알고리즘 & AI 심화</li>
+                        <li class="flex items-center gap-2 text-sm font-medium"><span class="w-1 h-1 bg-primary rounded-full"></span> 게임 엔진 마스터 클래스</li>
+                    </ul>
+                    <div class="flex gap-2">
+                        <a href="major-cs.html" class="flex-1 text-center py-3 bg-slate-50 dark:bg-slate-700 rounded-xl text-xs font-bold hover:bg-primary hover:text-white transition-all text-blue-700 dark:text-blue-300">CS/SW</a>
+                        <a href="major-game.html" class="flex-1 text-center py-3 bg-slate-50 dark:bg-slate-700 rounded-xl text-xs font-bold hover:bg-primary hover:text-white transition-all text-blue-700 dark:text-blue-300">Game</a>
+                    </div>
                 </div>
-                <div class="card">
-                    <h3>게임콘텐츠학</h3>
-                    <p>상상력을 기술로 구현하는 창의적인 거점. 게임 기획, 그래픽, 프로그래밍의 실무 역량을 갖춘 차세대 게임 산업 전문가를 꿈꿉니다.</p>
+
+                <!-- Card: Survival -->
+                <div class="group bg-white dark:bg-slate-800 p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all scroll-reveal">
+                    <div class="w-14 h-14 bg-emerald-100 dark:bg-emerald-900/30 rounded-2xl flex items-center justify-center text-emerald-600 mb-6">
+                        <span class="material-symbols-outlined text-3xl">favorite</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">캠퍼스 생존 가이드</h3>
+                    <p class="text-slate-500 mb-8 leading-relaxed">창의관 맛집부터 최적의 공부 명소까지, 선배들이 전하는 리얼 캠퍼스 라이프 팁.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-2 text-sm font-medium"><span class="w-1 h-1 bg-emerald-600 rounded-full"></span> 노트북 추천 Spec</li>
+                        <li class="flex items-center gap-2 text-sm font-medium"><span class="w-1 h-1 bg-emerald-600 rounded-full"></span> 주변 식당 리얼 리뷰</li>
+                    </ul>
+                    <a href="survival-guide.html" class="block w-full text-center py-3 bg-emerald-600 text-white rounded-xl text-xs font-bold hover:bg-emerald-700 transition-all">가이드 보기</a>
+                </div>
+
+                <!-- Card: Academic -->
+                <div class="group bg-white dark:bg-slate-800 p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all scroll-reveal">
+                    <div class="w-14 h-14 bg-orange-100 dark:bg-orange-900/30 rounded-2xl flex items-center justify-center text-orange-600 mb-6">
+                        <span class="material-symbols-outlined text-3xl">event_note</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">학사 및 커리어</h3>
+                    <p class="text-slate-500 mb-8 leading-relaxed">장학금 제도, 졸업 요건, 자격증 로드맵 등 당신의 미래를 체계적으로 설계하세요.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-2 text-sm font-medium"><span class="w-1 h-1 bg-orange-600 rounded-full"></span> 졸업 포트폴리오 가이드</li>
+                        <li class="flex items-center gap-2 text-sm font-medium"><span class="w-1 h-1 bg-orange-600 rounded-full"></span> 학점 관리 필살기</li>
+                    </ul>
+                    <a href="academic.html" class="block w-full text-center py-3 bg-orange-600 text-white rounded-xl text-xs font-bold hover:bg-orange-700 transition-all">학사 정보</a>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section id="guide" style="padding-top: 100px;">
-            <div class="section-title">
-                <h2>신입생 생존 가이드</h2>
-                <p>개발과 게임, 두 마리 토끼를 잡는 선배들의 팁</p>
+    <!-- Latest Articles / News Feed -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="orbitron text-3xl font-bold mb-2">Latest Insights</h2>
+                    <p class="text-slate-500">엔지니어링의 새로운 물결을 확인하세요.</p>
+                </div>
+                <button class="text-primary font-bold flex items-center gap-2 hover:translate-x-1 transition-transform">
+                    View All <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
             </div>
-            <div class="grid-container">
-                <div class="card">
-                    <h3>💻 코딩 공부의 시작</h3>
-                    <p>C언어, Java... 첫 단추를 잘 꿰는 방법과 유용한 개발 툴(IDE), 깃허브 활용법을 안내합니다.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article class="flex gap-6 p-6 bg-white dark:bg-slate-800 rounded-3xl border border-slate-100 dark:border-slate-800 hover:border-primary transition-all scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=400" alt="post" class="w-32 h-32 object-cover rounded-2xl">
+                    <div>
+                        <span class="text-[10px] font-bold text-primary uppercase orbitron">Security</span>
+                        <h4 class="text-xl font-bold mt-2 mb-2">AI 시대의 사이버 보안 로드맵</h4>
+                        <p class="text-sm text-slate-500 line-clamp-2">생성형 AI의 등장으로 변화하는 정보보호 체계와 신입생이 갖춰야 할 보안 지식...</p>
+                    </div>
+                </article>
+                <article class="flex gap-6 p-6 bg-white dark:bg-slate-800 rounded-3xl border border-slate-100 dark:border-slate-800 hover:border-primary transition-all scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&q=80&w=400" alt="post" class="w-32 h-32 object-cover rounded-2xl">
+                    <div>
+                        <span class="text-[10px] font-bold text-purple-600 uppercase orbitron">Game Dev</span>
+                        <h4 class="text-xl font-bold mt-2 mb-2">언리얼 엔진 5.4 업데이트 분석</h4>
+                        <p class="text-sm text-slate-500 line-clamp-2">게임콘텐츠 전공생이 주목해야 할 나나이트와 루멘의 새로운 변화점 분석...</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-slate-950 text-slate-400 py-16">
+    <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-12 border-b border-slate-800 pb-12">
+            <div class="max-w-xs">
+                <div class="text-2xl font-bold text-white orbitron mb-6">WKU_ENG3</div>
+                <p class="text-sm leading-relaxed">
+                    원광대학교 창의공과대학 공학3계열의 공식 디지털 허브입니다. 우리는 미래의 소프트웨어와 게임 산업을 이끌 인재를 육성합니다.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+                <div>
+                    <h5 class="text-white font-bold mb-6">Features</h5>
+                    <ul class="space-y-4 text-sm">
+                        <li><a href="major-cs.html" class="hover:text-white transition-colors">Computer / SW</a></li>
+                        <li><a href="major-game.html" class="hover:text-white transition-colors">Game Contents</a></li>
+                        <li><a href="academic.html" class="hover:text-white transition-colors">Curriculum</a></li>
+                    </ul>
                 </div>
-                <div class="card">
-                    <h3>🎮 공대생의 라이프</h3>
-                    <p>창의관과 공과대학에서의 일상, 캠퍼스 내 맛집 정보와 밤샘 코딩하기 좋은 장소 추천.</p>
-                </div>
-                <div class="card">
-                    <h3>🤝 네트워킹 & 공모전</h3>
-                    <p>실력을 키울 수 있는 교내외 해커톤, 게임 잼 정보와 선후배 간의 소통 노하우.</p>
+                <div>
+                    <h5 class="text-white font-bold mb-6">Links</h5>
+                    <ul class="space-y-4 text-sm">
+                        <li><a href="survival-guide.html" class="hover:text-white transition-colors">Survival Guide</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Notice Board</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Q&A</a></li>
+                    </ul>
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-xs uppercase orbitron tracking-widest text-slate-600">© 2024 Wonkwang Engineering Escola. All rights reserved.</div>
+            <div class="flex gap-6">
+                <a href="#" class="w-10 h-10 bg-slate-900 rounded-full flex items-center justify-center hover:bg-primary transition-all"><span class="material-symbols-outlined text-sm">mail</span></a>
+                <a href="#" class="w-10 h-10 bg-slate-900 rounded-full flex items-center justify-center hover:bg-primary transition-all"><span class="material-symbols-outlined text-sm">public</span></a>
+            </div>
+        </div>
+    </div>
+</footer>
 
-    <footer>
-        <p>&copy; 2026 Wonkwang University Engineering 3. Built for Future Devs.</p>
-        <p style="margin-top: 10px; font-size: 0.7rem;">Designed for jin0-yang</p>
-    </footer>
-
-    <script src="app.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

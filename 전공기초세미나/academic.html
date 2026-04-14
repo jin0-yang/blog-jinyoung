@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html class="light" lang="ko">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Academic & Career | WKU Portal</title>
+    <meta name="description" content="원광대학교 학사 제도, 장학금 혜택 및 IT 자격증 취득 로드맵을 통해 성공적인 커리어를 설계하세요."/>
+    
+    <!-- OG Tags -->
+    <meta property="og:title" content="Academic & Career | WKU Portal"/>
+    <meta property="og:description" content="학점 관리부터 취업까지, 공학도를 위한 체계적인 비전 설계."/>
+    <meta property="og:image" content="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000"/>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d97706",
+                        "on-surface": "#191c1d",
+                        "surface": "#f8f9fa"
+                    },
+                    fontFamily: {
+                        "orbitron": ["Orbitron"],
+                        "mono": ["JetBrains Mono"]
+                    }
+                },
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface transition-colors duration-300">
+
+<header class="fixed top-0 w-full z-50 glass-nav shadow-sm">
+    <div class="flex justify-between items-center px-8 h-20 max-w-full">
+        <div class="flex items-center gap-4">
+            <a href="index.html" class="flex items-center gap-2 text-primary">
+                <span class="material-symbols-outlined">arrow_back</span>
+                <span class="text-2xl font-bold orbitron tracking-tighter">WKU_ENG3</span>
+            </a>
+        </div>
+        <nav class="hidden md:flex items-center gap-8 font-medium">
+            <a class="nav-link text-slate-600" href="index.html">Home</a>
+            <a class="nav-link text-slate-600 hover:text-primary" href="major-cs.html">Computer / SW</a>
+            <a class="nav-link text-slate-600 hover:text-primary" href="major-game.html">Game Contents</a>
+            <a class="nav-link text-slate-600 hover:text-primary" href="survival-guide.html">Survival Guide</a>
+            <a class="nav-link text-primary font-bold border-b-2 border-primary" href="academic.html">Academic</a>
+        </nav>
+        <div class="flex items-center gap-4">
+            <button id="dark-mode-toggle" class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+                <span class="material-symbols-outlined" id="dark-mode-icon">dark_mode</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main class="pt-20">
+    <!-- Hero -->
+    <section class="py-24 bg-orange-50 dark:bg-orange-900/10">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="flex-1">
+                    <h1 class="orbitron text-4xl md:text-6xl font-bold mb-8 text-primary">Academic &<br/>Career Vision</h1>
+                    <p class="text-xl text-slate-600 dark:text-slate-400">학점 관리부터 장학금 혜택, 그리고 졸업 후 커리어 로드맵까지. 엔지니어로서의 체계적인 성장을 지원합니다.</p>
+                </div>
+                <div class="flex-1 grid grid-cols-2 gap-4">
+                    <div class="p-6 bg-white dark:bg-slate-800 rounded-3xl shadow-sm">
+                        <div class="text-xs font-bold text-slate-400 uppercase orbitron mb-2">Credits</div>
+                        <div class="text-2xl font-bold">140 pt</div>
+                    </div>
+                    <div class="p-6 bg-white dark:bg-slate-800 rounded-3xl shadow-sm">
+                        <div class="text-xs font-bold text-slate-400 uppercase orbitron mb-2">GPA</div>
+                        <div class="text-2xl font-bold">4.5 Max</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scholarship Info -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <h2 class="orbitron text-3xl font-bold mb-12">Scholarship Programs</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="p-8 bg-white dark:bg-slate-800 rounded-3xl border border-slate-100 dark:border-slate-800 group hover:border-primary transition-all">
+                    <h4 class="text-xl font-bold mb-4">성적 우수 장학금 (봉황 장학)</h4>
+                    <p class="text-sm text-slate-500 mb-6">직전 학기 성적이 상위 5% 이내인 학생에게 등록금 전액 또는 일부를 감면합니다.</p>
+                    <div class="text-xs font-bold text-primary orbitron">REQUIREMENT: GPA 4.0+</div>
+                </div>
+                <div class="p-8 bg-white dark:bg-slate-800 rounded-3xl border border-slate-100 dark:border-slate-800 group hover:border-primary transition-all">
+                    <h4 class="text-xl font-bold mb-4">창의 인재 마일리지</h4>
+                    <p class="text-sm text-slate-500 mb-6">자격증 취득, 각종 대회 수상, 봉사 활동 등을 점수화하여 학업 장려금을 지급합니다.</p>
+                    <div class="text-xs font-bold text-primary orbitron">REQUIREMENT: ACADEMIC ACTIVITIES</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Roadmap -->
+    <section class="py-24 bg-slate-100 dark:bg-slate-900/50">
+        <div class="container mx-auto px-6">
+            <h2 class="orbitron text-3xl font-bold mb-16 text-center">Certificate Roadmap</h2>
+            <div class="relative max-w-4xl mx-auto">
+                <div class="absolute left-1/2 top-0 bottom-0 w-px bg-slate-300 dark:bg-slate-700 hidden md:block"></div>
+                
+                <div class="relative z-10 space-y-12">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col md:flex-row items-center gap-8 scroll-reveal">
+                        <div class="flex-1 md:text-right">
+                            <h4 class="font-bold text-lg">정보처리기사 (필수)</h4>
+                            <p class="text-sm text-slate-500">소프트웨어 설계와 개발의 기초를 아우르는 대한민국 엔지니어의 상징</p>
+                        </div>
+                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold orbitron">01</div>
+                        <div class="flex-1"></div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="flex flex-col md:flex-row items-center gap-8 scroll-reveal">
+                        <div class="flex-1"></div>
+                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold orbitron">02</div>
+                        <div class="flex-1 text-left">
+                            <h4 class="font-bold text-lg">AWS Certified Cloud</h4>
+                            <p class="text-sm text-slate-500">글로벌 클라우드 인프라 이해와 관리 능력을 입증하는 국제 자격증</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flex flex-col md:flex-row items-center gap-8 scroll-reveal">
+                        <div class="flex-1 md:text-right">
+                            <h4 class="font-bold text-lg">Unity Certified User</h4>
+                            <p class="text-sm text-slate-500">게임 기획 및 개발 실무 능력을 인증받는 글로벌 라이선스</p>
+                        </div>
+                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold orbitron">03</div>
+                        <div class="flex-1"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Graduation Requirements -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="bg-slate-950 text-white p-12 md:p-20 rounded-[3rem] overflow-hidden relative">
+                <div class="relative z-10">
+                    <h2 class="orbitron text-3xl font-bold mb-8">Graduation Check-list</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-4">
+                                <span class="material-symbols-outlined text-primary">done_all</span>
+                                <span>총 이수 학점: 140학점 (전공 72학점 이상)</span>
+                            </li>
+                            <li class="flex items-center gap-4">
+                                <span class="material-symbols-outlined text-primary">done_all</span>
+                                <span>외국어 자격: TOEIC 700점 또는 관련 수업 이수</span>
+                            </li>
+                        </ul>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-4">
+                                <span class="material-symbols-outlined text-primary">done_all</span>
+                                <span>졸업 작품 (캡스톤 디자인) 통과</span>
+                            </li>
+                            <li class="flex items-center gap-4">
+                                <span class="material-symbols-outlined text-primary">done_all</span>
+                                <span>산학 협력 프로젝트 1회 이상 참가</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="absolute top-0 right-0 w-64 h-64 bg-primary/20 blur-[100px]"></div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-slate-950 text-slate-400 py-12">
+    <div class="container mx-auto px-6 text-center text-xs">
+        © 2024 Wonkwang University | Academic & Career Portal
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
